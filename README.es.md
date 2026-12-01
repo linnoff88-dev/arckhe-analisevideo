@@ -13,12 +13,12 @@ enlace suelto o êÂ«analiza este videoêÂ» siguen yendo a ARCKHêVOX).
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-analisevideo/
 
 ## Uso
 
 ```bash
-S=~/projetos/analisevideo/analisevideo.sh
+S=~/projetos/arckhe-analisevideo/analisevideo.sh
 
 bash $S analisa <url|arquivo> [slug] [--keep-src] [--prompt "..."]
 bash $S ver     <slug>       # informe markdown
@@ -55,7 +55,7 @@ Necesita `yt-dlp`, `ffmpeg`/`ffprobe`, `jq`, `python3` y una `GOOGLE_API_KEY`
 
 ## Base de datos
 
-Cada anêÂ¡lisis se convierte en una carpeta en `~/projetos/output/analisevideo/<slug>/` con
+Cada anêÂ¡lisis se convierte en una carpeta en `~/projetos/output/arckhe-analisevideo/<slug>/` con
 `meta.json`, `analise.json` y `analise.md`. Se aêÂ±ade una lêÂ­nea por video a
 `index.jsonl` ê¢â¬â es lo que leen `list`, `search` y `stats`. El video descargado se
 borra al final (guêÂ¡rdalo con `--keep-src`).

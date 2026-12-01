@@ -12,12 +12,12 @@ links or â€œanalyze this videoâ€ still go to ARCKHÉVOX).
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-analisevideo/
 
 ## Usage
 
 ```bash
-S=~/projetos/analisevideo/analisevideo.sh
+S=~/projetos/arckhe-analisevideo/analisevideo.sh
 
 bash $S analisa <url|arquivo> [slug] [--keep-src] [--prompt "..."]
 bash $S ver     <slug>       # markdown report
@@ -53,7 +53,7 @@ Requires `yt-dlp`, `ffmpeg`/`ffprobe`, `jq`, `python3`, and a `GOOGLE_API_KEY`
 
 ## Database
 
-Each analysis becomes a folder in `~/projetos/output/analisevideo/<slug>/` with
+Each analysis becomes a folder in `~/projetos/output/arckhe-analisevideo/<slug>/` with
 `meta.json`, `analise.json`, and `analise.md`. One line per video is added to
 `index.jsonl` â€” this is what `list`, `search`, and `stats` read. The downloaded
 video is deleted at the end (keep it with `--keep-src`).

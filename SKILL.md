@@ -8,7 +8,7 @@ description: SO POR COMANDO EXPLICITO `/analisevideo`. Nao dispare por vibe, por
 **Gatilho unico: o comando `/analisevideo`.** Sem comando, nao rode esta skill â€”
 "analisa esse video" solto vai pro vox (`analyze`), de proposito.
 
-`bash /home/nmaldaner/projetos/openpcbotv2/skills/analisevideo/analisevideo.sh <subcmd>`
+`bash /home/nmaldaner/projetos/openpcbotv2/skills/arckhe-analisevideo/analisevideo.sh <subcmd>`
 
 Nao transcreve fala. Quem transcreve e a skill **ARCKHÉvox**. Se o usuario quiser
 a fala, mande pro vox; se quiser entender *como o video foi feito*, e aqui.
@@ -16,7 +16,7 @@ a fala, mande pro vox; se quiser entender *como o video foi feito*, e aqui.
 ## Comandos
 
 ```bash
-S=/home/nmaldaner/projetos/openpcbotv2/skills/analisevideo/analisevideo.sh
+S=/home/nmaldaner/projetos/openpcbotv2/skills/arckhe-analisevideo/analisevideo.sh
 
 bash $S analisa <url|path> [slug] [--keep-src]   # baixa (yt-dlp), analisa, grava no banco
 bash $S ver     <slug>        # relatorio markdown (o que mandar no Telegram)
@@ -30,9 +30,9 @@ bash $S reindex               # reconstroi o index a partir das pastas
 
 ## O que sai
 
-Banco em `~/projetos/output/analisevideo/<slug>/`:
+Banco em `~/projetos/output/arckhe-analisevideo/<slug>/`:
 `meta.json` (titulo, canal, duracao, resolucao), `analise.json` (estruturado),
-`analise.md` (relatorio). Index geral em `~/projetos/output/analisevideo/index.jsonl`
+`analise.md` (relatorio). Index geral em `~/projetos/output/arckhe-analisevideo/index.jsonl`
 â€” uma linha por video, e o que `list`/`search`/`stats` leem.
 
 Campos da analise: fotografia (paleta hex, luz, look, lente, DOF, grain),
