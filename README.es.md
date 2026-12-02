@@ -2,14 +2,14 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-AnêÂ¡lisis **visual y cARCKHêtogrêÂ¡fico** de video con Gemini, archivado en una base
+AnêÂ¡lisis **visual y cARCKHÉtogrêÂ¡fico** de video con Gemini, archivado en una base
 de datos local consultable. No es una transcripciêÂ³n del habla: lo que sale de
 aquêÂ­ es lo que un director de fotografêÂ­a, un editor y un productor musical ven
 en el material.
 
 Funciona como skill de [OpenPCBot](https://github.com/linnoff88-dev/openpcbotv2) con
 el comando `/analisevideo` ê¢â¬â deliberadamente **no se activa por vibra** (un
-enlace suelto o êÂ«analiza este videoêÂ» siguen yendo a ARCKHêVOX).
+enlace suelto o êÂ«analiza este videoêÂ» siguen yendo a ARCKHÉVOX).
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
@@ -80,8 +80,8 @@ funciona:
 |---|---|
 | `GOOGLE_API_KEY` | la de siempre |
 | `GEMINI_API_KEY` | idem (se deduplica si tiene el mismo valor) |
-| `GEMINI_API_KEY_ARCKHêCCBOT_TIME` | `projects/1056030032122` |
-| `GEMINI_API_KEY_ARCKHêCCBOT_PROMPTS` | `projects/1000152753819` |
+| `GEMINI_API_KEY_ARCKHÉCCBOT_TIME` | `projects/1056030032122` |
+| `GEMINI_API_KEY_ARCKHÉCCBOT_PROMPTS` | `projects/1000152753819` |
 
 Todas se obtienen de `~/projetos/wifi/.env` (o del `.env` local).
 
