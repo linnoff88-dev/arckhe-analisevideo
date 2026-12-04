@@ -1,6 +1,6 @@
 ---
 name: analisevideo
-description: SO POR COMANDO EXPLICITO `/analisevideo`. Nao dispare por vibe, por link de video nem por pedido em linguagem natural â€” analise falada de video continua sendo do vox (`analyze`). Faz analise VISUAL/cARCKHÉtografica com Gemini (camera, plano, luz, paleta, montagem, trilha, grafismo, como refazer) e arquiva num banco pesquisavel.
+description: SO POR COMANDO EXPLICITO `/analisevideo`. Nao dispare por vibe, por link de video nem por pedido em linguagem natural â€” analise falada de video continua sendo do vox (`analyze`). Faz analise VISUAL/cinematografica com Gemini (camera, plano, luz, paleta, montagem, trilha, grafismo, como refazer) e arquiva num banco pesquisavel.
 ---
 
 # analisevideo â€” o que um cineasta ve no video

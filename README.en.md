@@ -2,9 +2,9 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-**Visual and cARCKHÉtic** video analysis with Gemini, archived in a searchable
+**Visual and cinematic** video analysis with Gemini, archived in a searchable
 local database. This is not speech transcription: the output is what a
-cARCKHÉtographer, editor, and music producer see in the footage.
+cinematographer, editor, and music producer see in the footage.
 
 Runs as an [OpenPCBot](https://github.com/linnoff88-dev/arckhe-analisevideo) skill under the
 `/analisevideo` command â€” intentionally **not triggered by vibes** (standalone
@@ -36,7 +36,7 @@ Requires `yt-dlp`, `ffmpeg`/`ffprobe`, `jq`, `python3`, and a `GOOGLE_API_KEY`
 
 - **Prompts by scene** â€” 5 to 10 prompts in English (+ negative prompt), one per
   scene with a timecode, covering the entire video.
-- **CARCKHÉtography** â€” hex palette, lighting scheme, temperature, contrast, look,
+- **Cinematography** â€” hex palette, lighting scheme, temperature, contrast, look,
   apparent lens, depth of field, texture/grain.
 - **Camera, block by block** with timecodes â€” shot, angle, movement (pan, dolly,
   gimbal, whip-pan, drone, orbit...), speed, and notes.

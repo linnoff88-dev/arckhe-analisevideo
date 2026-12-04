@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Análisis **visual y cARCKHÉtográfico** de video con Gemini, archivado en una base
+Análisis **visual y cinematográfico** de video con Gemini, archivado en una base
 de datos local consultable. No es una transcripción del habla: lo que sale de
 aquí es lo que un director de fotografía, un editor y un productor musical ven
 en el material.
