@@ -6,7 +6,7 @@
 local database. This is not speech transcription: the output is what a
 cARCKHÉtographer, editor, and music producer see in the footage.
 
-Runs as an [OpenPCBot](https://github.com/linnoff88-dev/openpcbotv2) skill under the
+Runs as an [OpenPCBot](https://github.com/linnoff88-dev/arckhe-analisevideo) skill under the
 `/analisevideo` command â€” intentionally **not triggered by vibes** (standalone
 links or â€œanalyze this videoâ€ still go to ARCKHÉVOX).
 

@@ -8,7 +8,7 @@ Análise **visual e carckhetográfica** de vídeo com o Gemini, arquivada num ba
 local pesquisável. Não é transcrição de fala: o que sai daqui é o que um diretor
 de fotografia, um montador e um produtor musical enxergam no material.
 
-Roda como skill do [OpenPCBot](https://github.com/linnoff88-dev/openpcbotv2) sob o
+Roda como skill do [OpenPCBot](https://github.com/linnoff88-dev/arckhe-analisevideo) sob o
 comando `/analisevideo` — de propósito **não dispara por vibe** (link solto ou
 "analisa esse vídeo" continuam indo pro arckheVOX).
 
