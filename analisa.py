@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Analise VISUAL/cARCKHêtografica de um video com o Gemini.
+"""Analise VISUAL/cinematografica de um video com o Gemini.
 
 Uso: analisa.py <video> <duracao_segundos> [meta.json] > analise.json
 
@@ -140,7 +140,7 @@ def upload(key: str, path: str, mime: str) -> str:
 # ORDEM das chaves. A primeira é a de sempre; as outras existem porque estão em
 # PROJETOS diferentes — cota estourada num projeto não estoura no outro.
 NOMES_CHAVE = ("GOOGLE_API_KEY", "GEMINI_API_KEY",
-               "GEMINI_API_KEY_ARCKHêCCBOT_TIME", "GEMINI_API_KEY_ARCKHêCCBOT_PROMPTS")
+               "GEMINI_API_KEY_ARCKHÉCCBOT_TIME", "GEMINI_API_KEY_ARCKHÉCCBOT_PROMPTS")
 
 # 429 = cota; 403 = chave bloqueada/restrita. Nos dois casos OUTRA chave resolve,
 # e esperar não resolve nada — é aqui que a redundância vale.
@@ -223,7 +223,7 @@ def tentar_com(key: str, path: str, mime: str, size: int, ctx: str, esperas) -> 
             # O comentario aqui dizia "a chave nao tem culpa e trocar nao ajuda"
             # — e isso e falso, medido em 2026-08-24: no mesmo minuto,
             # GOOGLE_API_KEY e GEMINI_API_KEY responderam e as duas
-            # GEMINI_API_KEY_ARCKHêCCBOT_* devolveram 503 ("This model is
+            # GEMINI_API_KEY_ARCKHÉCCBOT_* devolveram 503 ("This model is
             # currently experiencing high demand"). O 503 do Gemini e por
             # PROJETO, nao global.
             #

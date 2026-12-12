@@ -67,19 +67,19 @@ def test_chaves_deduplicam_pelo_valor(monkeypatch):
     vezes a mesma coisa depois de um 429 é só perder tempo."""
     monkeypatch.setenv("GOOGLE_API_KEY", "aaa")
     monkeypatch.setenv("GEMINI_API_KEY", "aaa")
-    monkeypatch.setenv("GEMINI_API_KEY_ARCKHêCCBOT_TIME", "bbb")
-    monkeypatch.delenv("GEMINI_API_KEY_ARCKHêCCBOT_PROMPTS", raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY_ARCKHÉCCBOT_TIME", "bbb")
+    monkeypatch.delenv("GEMINI_API_KEY_ARCKHÉCCBOT_PROMPTS", raising=False)
     assert analisa.chaves_disponiveis() == [("GOOGLE_API_KEY", "aaa"),
-                                            ("GEMINI_API_KEY_ARCKHêCCBOT_TIME", "bbb")]
+                                            ("GEMINI_API_KEY_ARCKHÉCCBOT_TIME", "bbb")]
 
 
 def test_chaves_respeitam_a_ordem(monkeypatch):
     for n in analisa.NOMES_CHAVE:
         monkeypatch.delenv(n, raising=False)
-    monkeypatch.setenv("GEMINI_API_KEY_ARCKHêCCBOT_PROMPTS", "z")
+    monkeypatch.setenv("GEMINI_API_KEY_ARCKHÉCCBOT_PROMPTS", "z")
     monkeypatch.setenv("GOOGLE_API_KEY", "a")
     assert [n for n, _ in analisa.chaves_disponiveis()] == [
-        "GOOGLE_API_KEY", "GEMINI_API_KEY_ARCKHêCCBOT_PROMPTS"]
+        "GOOGLE_API_KEY", "GEMINI_API_KEY_ARCKHÉCCBOT_PROMPTS"]
 
 
 @pytest.mark.parametrize("codigo", [429, 403])
@@ -111,7 +111,7 @@ def test_congestao_que_NAO_passa_vira_troca_de_chave(monkeypatch, video):
     """503 esgotado troca de chave — porque o 503 do Gemini e POR PROJETO.
 
     Medido em 2026-08-24: no mesmo minuto, GOOGLE_API_KEY e GEMINI_API_KEY
-    responderam e as duas GEMINI_API_KEY_ARCKHêCCBOT_* devolveram 503. O codigo
+    responderam e as duas GEMINI_API_KEY_ARCKHÉCCBOT_* devolveram 503. O codigo
     insistia 6 vezes com a chave lotada (5,5 min) e desistia com duas chaves
     boas na lista, nunca tentadas — foi assim que os jobs 5156/5158/5159
     morreram com o video ja baixado e comprimido.
@@ -145,7 +145,7 @@ def test_main_TROCA_de_chave_e_conclui(monkeypatch, video, capsys):
     for n in analisa.NOMES_CHAVE:
         monkeypatch.delenv(n, raising=False)
     monkeypatch.setenv("GOOGLE_API_KEY", "estourada")
-    monkeypatch.setenv("GEMINI_API_KEY_ARCKHêCCBOT_TIME", "boa")
+    monkeypatch.setenv("GEMINI_API_KEY_ARCKHÉCCBOT_TIME", "boa")
 
     usadas = []
 
@@ -162,14 +162,14 @@ def test_main_TROCA_de_chave_e_conclui(monkeypatch, video, capsys):
     assert usadas == ["estourada", "boa"]           # tentou uma, passou pra outra
     saida = capsys.readouterr()
     assert json.loads(saida.out)["resumo"] == "ok"
-    assert "GEMINI_API_KEY_ARCKHêCCBOT_TIME" in saida.err   # diz qual usou
+    assert "GEMINI_API_KEY_ARCKHÉCCBOT_TIME" in saida.err   # diz qual usou
 
 
 def test_main_com_TODAS_estouradas_explica(monkeypatch, video, capsys):
     for n in analisa.NOMES_CHAVE:
         monkeypatch.delenv(n, raising=False)
     monkeypatch.setenv("GOOGLE_API_KEY", "a")
-    monkeypatch.setenv("GEMINI_API_KEY_ARCKHêCCBOT_PROMPTS", "b")
+    monkeypatch.setenv("GEMINI_API_KEY_ARCKHÉCCBOT_PROMPTS", "b")
     monkeypatch.setattr(urllib.request, "urlopen",
                         lambda *a, **k: (_ for _ in ()).throw(_erro(429)))
     monkeypatch.setattr(sys, "argv", ["analisa.py", video, "12"])

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# analisevideo — analise VISUAL/cARCKHÉtografica de video (Gemini) + banco local.
+# analisevideo — analise VISUAL/cinematografica de video (Gemini) + banco local.
 #
 #   analisevideo.sh analisa <url|path> [slug] [--keep-src] [--prompt "..."]
 #   analisevideo.sh ver     <slug>            # relatorio markdown
